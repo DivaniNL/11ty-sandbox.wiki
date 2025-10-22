@@ -11,6 +11,8 @@ Op hun eigen site is er ook een hele uitgebreide documentatie over hoe je met de
 
 https://www.11ty.dev/docs/
 
+
+
 ## Compiling
 
 De code compiled lekker (in iedergeval als je gebruik maakt van nunjucks en markdown, wat ik in mijn test heb gedaan.
@@ -19,3 +21,17 @@ Voor de CSS moest ik dit wel handmatig aanzetten met de volgende config instelli
 eleventyConfig.addPassthroughCopy("./src/css");
 eleventyConfig.addWatchTarget("./src/css/");
 ```
+
+## Script recognizing (zo noem ik het)
+
+Bij 11ty werkt het heel handig om een script aan te spreken. Als je een `_data` folder hebt, dan is die data beschikbaar in je bestanden.
+
+Bron die mij heeft geholpen dit onderwerp beter te begrijpen:
+https://benmyers.dev/blog/eleventy-data-cascade/
+
+Dit vind ik echt heel fijn.
+
+
+## Filters
+
+Het voordeel aan 11ty filters is dat deze heel custom gemaakt kunnen worden, maar dat maakt het wel lastig. Elke filter werkt weer anders, en dit voelt een beetje als backend programmeren, maar weet niet zeker of dat zo is.
